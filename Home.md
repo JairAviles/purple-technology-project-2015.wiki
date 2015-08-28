@@ -16,4 +16,4 @@ The following project is related to my official application for an internship at
 2. Please, visit the [Issues page](https://github.com/JairAviles/purple-technology-project-2015/wiki/Issues-Log) in order to track down each step of the development process such as problem, facts and any other matter.
 
 ### Disclaimer
-The aim of this project is just to solve the challenge. However, in order to keep best cases practices as a Software Engineer, I keep all the versions on the project using GIT and sharing it on GITHUB platform. There are not either profitable reasons or intentions to represent [Purple Technology] (www.purple-technology.com) and/or promote their products and services.
+The aim of this project is just to solve the challenge. However, in order to keep best cases practices as a Software Engineer, I keep all the versions on the project using GIT and sharing it on GITHUB platform. There are not either profitable reasons or intentions to represent [Purple Technology](www.purple-technology.com) and/or promote their products and services.
