@@ -9,6 +9,8 @@ The following project is related to my official application for an internship at
   * [node-middleware](https://github.com/JairAviles/node-middleware)
   * [sfotipy](https://github.com/JairAviles/sfotipy)
 2. Please, visit the [Exchange Rates Page](https://github.com/JairAviles/purple-technology-project-2015/wiki/Exchange-Rates) in order to read all the related information to testing this project
+  - Did not have enough time to learn and implement CoffeScript. Pure javascript was used.
+  - Did not have enough time to develop the bonus tasks as I mention above I focused and trained my nodeJs skills in order to complete the main task
 3. Please, visit the [Issues page](https://github.com/JairAviles/purple-technology-project-2015/wiki/Issues-Log) in order to track down each step of the development process such as problem, facts and any other matter.
 
 ### Disclaimer
