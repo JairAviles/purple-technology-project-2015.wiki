@@ -13,7 +13,7 @@ Here you can find the log history for each issue I have raised during the timeli
     * Enviroment variables definition
     * Black list for valid currencies
     * Moved to config/ 
-  * Making unit test, when (re)starting up a server and retriving reply by handling getExchangeRate function, usually got a response with status code of 500 at first call due to the fact callback executed within oxr.latest function still not finished. The previous behaviour is handled with a try-catch block on getExhcangeRate, is not a matter to consider a lot because api response well after first call, but have not figure out yet how to avoid it.
+  * [BUG] Making unit test, when (re)starting up a server and retriving reply by handling getExchangeRate function, usually got a response with status code of 500 at first call due to the fact callback executed within oxr.latest function still not finished. The previous behaviour is handled with a try-catch block on getExhcangeRate, is not a matter to consider a lot because api response well after first call, but have not figure out yet how to avoid it.
 * Changes merged and commited in 'master' branch
 
 ### Issue No. 1
