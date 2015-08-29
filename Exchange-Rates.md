@@ -4,6 +4,10 @@ Please, select any [available releases](https://github.com/JairAviles/purple-tec
 
 Go to your source directory `$ cd [your source code directory]` and install dependecies using npm as followin `npm install`
 
+## Production deployed
+
+The latest master code version was deployed on Heroku. Please access to [purple-technology-project-2015.herokuapp.com](http://purple-technology-project-2015.herokuapp.com/)
+
 ## Running at local
 
 You can either run in a single process or using a demon process such as [nodemon](https://www.npmjs.com/package/nodemon) or [supervisor](https://www.npmjs.com/package/supervisor) in your command bash line.
