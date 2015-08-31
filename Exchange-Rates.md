@@ -17,6 +17,19 @@ The exchange-rates api is [available](http://purple-technology-project-2015.hero
 
 It returns value from [openexchangerates](https://openexchangerates.org/) api. For development pursposes, this project set api id as **0bde6c73f7754a0da05461c28e769000**, thus, open exchange rates npm module is a dependency. In addition, money and q modules are also included due to the facility of coding for api calling logic.
 
+You will recieve a JSON format object with the following structure:
+
+````
+{
+ "baseCurrency":
+    {"fromCurrency":"USD", //Always setted to base currency which is USD
+     "amount":[value]}, // Default value is 1
+ "toCurrency":
+    {"toCurrency":[value], // 3 char digit code of Currency to converse
+     "amountRate":[value]} // amount Rate after doing exchange rate
+}
+````
+
 ## Installation
 
 Please, select any [available releases](https://github.com/JairAviles/purple-technology-project-2015/releases) and download source code. Feel free also to fork or clone the [latest](https://github.com/JairAviles/purple-technology-project-2015) master branch code source available.
