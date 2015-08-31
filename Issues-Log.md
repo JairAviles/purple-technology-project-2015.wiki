@@ -13,7 +13,7 @@ Here you can find the log history for each issue I have raised during the timeli
     * Enviroment variables definition
     * Black list for valid currencies
     * Moved to config/ 
-  * [BUG] Making unit test, when (re)starting up a server and retriving reply by handling getExchangeRate function, usually got a null response from oxr.latest at first call due to the fact callback executed within function still not finished. The previous behaviour is handled with a try-catch block on getExhcangeRate, is not a matter to consider a lot because api response well after first call, but have not figure out yet how to avoid it after trying with promises. Thinking to test another API third party just for prove the above statement.
+  * [BUG] Making unit test, when (re)starting up a server and retrieving reply by handling getExchangeRate function, usually got a null response from oxr.latest at first call due to the fact callback executed within function still not finished. The previous behaviour is handled with a try-catch block on getExhcangeRate, after first call responses well though. Notwithstanding, I have not figure out yet how to avoid it after trying with promises. Thinking to test another API third party just to prove my supposition.
    ![API call Bug](https://github.com/JairAviles/purple-technology-project-2015/blob/add/exchange-rates/images/issue_2_image_2.png)
 * Changes merged and commited in 'master' branch
 
