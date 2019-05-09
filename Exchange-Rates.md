@@ -4,7 +4,7 @@ The exchange-rates api is [available](http://purple-technology-project-2015.hero
 
   + ~/ - Greeting response
 
-  + ~/USD?toCurrency=[value] - Base currency receives required Currency value (3 chars value) from the white list (USD, EUR, CZK, GBP, JPY)
+  + ~/USD?toCurrency=[value] - Base currency receives required Currency value (3 chars value) from the white list (USD, EUR, CZK, GBP, JPY, MXN, BRL)
 
   + ~/USD?toCurrency=[value]&amount=[value] - amount parameter is a optional and is defined as number type. Default value is 1
 
